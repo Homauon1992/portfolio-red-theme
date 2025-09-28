@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chris Barin - Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav class="nav">
+            <div class="logo">Chris Barin</div>
+            <div class="menu-toggle" id="mobile-menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#hero">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#portfolio">Portfolio</a></li>
+                <li><a href="#reviews">Reviews</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="hero" class="hero">
+        <div class="hero-content">
+            <h1>Chris Barin</h1>
+            <p>36, Bucharest, Romania</p>
+            <p>14 Years of Experience in Design | Adobe Certified Instructor</p>
+            <p>Specializing in Web and App Design</p>
+            <a href="#portfolio" class="btn">View My Work</a>
+        </div>
+    </section>
+
+    <section id="about" class="about">
+        <div class="about-content">
+            <h2>About Me</h2>
+            <p>With 14 years of dedicated experience in the design industry, I, Chris Barin, have honed my skills to specialize in creating intuitive and engaging web and app designs.</p>
+            <p>As an Adobe Certified Instructor, I bring a unique blend of practical expertise and pedagogical knowledge, ensuring not only cutting-edge design solutions but also a deep understanding of the tools and principles that drive them.</p>
+            <p>My passion lies in transforming complex ideas into elegant, user-centric digital experiences.</p>
+        </div>
+    </section>
+
+    <section id="portfolio" class="portfolio">
+        <div class="portfolio-content">
+            <h2>My Portfolio</h2>
+            <div class="categories">
+                <button class="category-btn active" data-category="all">All</button>
+                <button class="category-btn" data-category="web-design">Web Design</button>
+                <button class="category-btn" data-category="app-design">App Design</button>
+                <button class="category-btn" data-category="branding">Branding</button>
+                <button class="category-btn" data-category="ui-ux">UI/UX</button>
+            </div>
+            <div class="portfolio-items">
+                <div class="portfolio-item web-design">
+                    <img src="https://via.placeholder.com/400x300?text=Web+Design+1" alt="Web Design 1">
+                    <h3>Web Project 1</h3>
+                </div>
+                <div class="portfolio-item app-design">
+                    <img src="https://via.placeholder.com/400x300?text=App+Design+1" alt="App Design 1">
+                    <h3>App Project 1</h3>
+                </div>
+                <div class="portfolio-item branding">
+                    <img src="https://via.placeholder.com/400x300?text=Branding+1" alt="Branding 1">
+                    <h3>Branding Project 1</h3>
+                </div>
+                <div class="portfolio-item ui-ux">
+                    <img src="https://via.placeholder.com/400x300?text=UI/UX+1" alt="UI/UX 1">
+                    <h3>UI/UX Project 1</h3>
+                </div>
+                <div class="portfolio-item web-design">
+                    <img src="https://via.placeholder.com/400x300?text=Web+Design+2" alt="Web Design 2">
+                    <h3>Web Project 2</h3>
+                </div>
+                <div class="portfolio-item app-design">
+                    <img src="https://via.placeholder.com/400x300?text=App+Design+2" alt="App Design 2">
+                    <h3>App Project 2</h3>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="reviews" class="reviews">
+        <div class="reviews-content">
+            <h2>Client Testimonials</h2>
+            <div class="review-items">
+                <div class="review-item">
+                    <p>"Chris is an exceptional designer! His work on our app was groundbreaking and truly elevated our user experience."</p>
+                    <div class="review-score">9.50</div>
+                    <h4>- John Doe, Tech Innovators</h4>
+                </div>
+                <div class="review-item">
+                    <p>"Working with Chris was a pleasure. He understood our vision perfectly and delivered a stunning website that exceeded our expectations."</p>
+                    <div class="review-score">9.75</div>
+                    <h4>- Jane Smith, Creative Solutions</h4>
+                </div>
+                <div class="review-item">
+                    <p>"An Adobe Certified Instructor, Chris's expertise shines through in every project. Highly recommend for any design needs!"</p>
+                    <div class="review-score">9.25</div>
+                    <h4>- Peter Jones, Global Brands</h4>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <div class="contact-content">
+            <h2>Get in Touch</h2>
+            <div class="contact-details">
+                <p>Phone: 0720.123.123</p>
+                <p>Address: Soseaua Giurgiului 230, sector 4, Bucuresti</p>
+                <div class="social-media">
+                    <a href="https://linkedin.com/in/chrisbarin" target="_blank">LinkedIn</a>
+                    <a href="https://behance.net/chrisbarin" target="_blank">Behance</a>
+                    <a href="https://dribbble.com/chrisbarin" target="_blank">Dribbble</a>
+                </div>
+            </div>
+            <form class="contact-form">
+                <input type="text" placeholder="Your Name" required>
+                <input type="email" placeholder="Your Email" required>
+                <textarea placeholder="Your Message" rows="5" required></textarea>
+                <button type="submit" class="btn">Send Message</button>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Chris Barin. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

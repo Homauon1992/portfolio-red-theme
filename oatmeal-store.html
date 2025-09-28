@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OhVaz - Premium Oatmeal Products</title>
+    <link rel="stylesheet" href="oatmeal-store.css">
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka+One:wght@400&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <h1>OhVaz</h1>
+                <span>Premium Oatmeal</span>
+            </div>
+            <div class="nav-menu">
+                <a href="#products">Products</a>
+                <a href="#about">About</a>
+                <a href="#faq">FAQ</a>
+                <a href="#contact">Contact</a>
+<div class="nav-buttons">
+                    <button class="cart-btn" id="cartBtn">
+                        <i class="fas fa-shopping-cart"></i>
+                        <span id="cartCount">0</span>
+                    </button>
+                    <button class="register-btn">Register</button>
+                </div>
+            </div>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Healthy & Delicious Oatmeal</h1>
+            <p>Premium quality oats packed with nutrition and flavor for your perfect breakfast</p>
+            <button class="cta-btn" onclick="document.getElementById('products').scrollIntoView({behavior: 'smooth'})">
+                Shop Now
+            </button>
+        </div>
+        <div class="hero-image">
+            <img src="Gemi2.4/images/bisc2-1024x922.jpg" alt="Premium Oatmeal">
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section id="products" class="products">
+        <div class="container">
+            <h2>Our Premium Oatmeal Collection</h2>
+            <div class="products-grid">
+                <div class="product-card" data-product="1">
+                    <div class="product-image">
+                        <img src="Gemi2.4/images/ananas-ch-416x374.jpg" alt="Pineapple Chia Oatmeal">
+                        <div class="product-overlay">
+                            <button class="quick-view" onclick="openProductModal(1)">Quick View</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Pineapple Chia Delight</h3>
+                        <p class="weight">500g</p>
+                        <div class="price">$12.99</div>
+                        <div class="rating">
+                            <span class="stars">★★★★★</span>
+                            <span class="review-score">4.85</span>
+                        </div>
+                        <button class="add-to-cart" onclick="addToCart(1)">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-product="2">
+                    <div class="product-image">
+                        <img src="Gemi2.4/images/b3-416x374.jpg" alt="Blueberry Boost Oatmeal">
+                        <div class="product-overlay">
+                            <button class="quick-view" onclick="openProductModal(2)">Quick View</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Blueberry Boost</h3>
+                        <p class="weight">450g</p>
+                        <div class="price">$11.49</div>
+                        <div class="rating">
+                            <span class="stars">★★★★★</span>
+                            <span class="review-score">4.92</span>
+                        </div>
+                        <button class="add-to-cart" onclick="addToCart(2)">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-product="3">
+                    <div class="product-image">
+                        <img src="Gemi2.4/images/migdale.jpg" alt="Almond Crunch Oatmeal">
+                        <div class="product-overlay">
+                            <button class="quick-view" onclick="openProductModal(3)">Quick View</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Almond Crunch Supreme</h3>
+                        <p class="weight">600g</p>
+                        <div class="price">$14.99</div>
+                        <div class="rating">
+                            <span class="stars">★★★★☆</span>
+                            <span class="review-score">4.67</span>
+                        </div>
+                        <button class="add-to-cart" onclick="addToCart(3)">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-product="4">
+                    <div class="product-image">
+                        <img src="Gemi2.4/images/papaya.jpg" alt="Tropical Papaya Oatmeal">
+                        <div class="product-overlay">
+                            <button class="quick-view" onclick="openProductModal(4)">Quick View</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Tropical Papaya Mix</h3>
+                        <p class="weight">500g</p>
+                        <div class="price">$13.49</div>
+                        <div class="rating">
+                            <span class="stars">★★★★★</span>
+                            <span class="review-score">4.78</span>
+                        </div>
+                        <button class="add-to-cart" onclick="addToCart(4)">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-product="5">
+                    <div class="product-image">
+                        <img src="Gemi2.4/images/prune2-416x374.jpg" alt="Prune Power Oatmeal">
+                        <div class="product-overlay">
+                            <button class="quick-view" onclick="openProductModal(5)">Quick View</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Prune Power Bowl</h3>
+                        <p class="weight">550g</p>
+                        <div class="price">$12.79</div>
+                        <div class="rating">
+                            <span class="stars">★★★★☆</span>
+                            <span class="review-score">4.61</span>
+                        </div>
+                        <button class="add-to-cart" onclick="addToCart(5)">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-product="6">
+                    <div class="product-image">
+                        <img src="Gemi2.4/images/unt.jpg" alt="Buttery Classic Oatmeal">
+                        <div class="product-overlay">
+                            <button class="quick-view" onclick="openProductModal(6)">Quick View</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Buttery Classic</h3>
+                        <p class="weight">400g</p>
+                        <div class="price">$10.99</div>
+                        <div class="rating">
+                            <span class="stars">★★★★★</span>
+                            <span class="review-score">4.89</span>
+                        </div>
+                        <button class="add-to-cart" onclick="addToCart(6)">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-product="7">
+                    <div class="product-image">
+                        <img src="Gemi2.4/images/Untitled-1234-416x374.jpg" alt="Signature Blend Oatmeal">
+                        <div class="product-overlay">
+                            <button class="quick-view" onclick="openProductModal(7)">Quick View</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Signature Blend</h3>
+                        <p class="weight">650g</p>
+                        <div class="price">$15.99</div>
+                        <div class="rating">
+                            <span class="stars">★★★★★</span>
+                            <span class="review-score">4.94</span>
+                        </div>
+                        <button class="add-to-cart" onclick="addToCart(7)">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-product="8">
+                    <div class="product-image">
+                        <img src="Gemi2.4/bisc2-1024x922.jpg" alt="Chocolate Chip Oatmeal">
+                        <div class="product-overlay">
+                            <button class="quick-view" onclick="openProductModal(8)">Quick View</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Chocolate Chip Cookie</h3>
+                        <p class="weight">500g</p>
+                        <div class="price">$13.99</div>
+                        <div class="rating">
+                            <span class="stars">★★★★★</span>
+                            <span class="review-score">4.96</span>
+                        </div>
+                        <button class="add-to-cart" onclick="addToCart(8)">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2>Why Choose OhVaz Oatmeal?</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <h3>Premium Quality, Naturally Sourced</h3>
+                    <p>Our oatmeal products are crafted from the finest organic oats, sourced directly from sustainable farms. Each blend is carefully crafted to provide maximum nutrition and incredible taste.</p>
+                    <ul>
+                        <li>100% Organic Ingredients</li>
+                        <li>No Artificial Preservatives</li>
+                        <li>Rich in Fiber & Protein</li>
+                        <li>Gluten-Free Options Available</li>
+                    </ul>
+                </div>
+                <div class="about-image">
+                    <img src="Gemi2.4/images/bisc2-1024x922.jpg" alt="Our Process">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Instagram Feed -->
+    <section class="instagram-feed">
+        <div class="container">
+            <h2>Follow Us @ohvaz_ro</h2>
+            <p>See our latest creations and customer favorites on Instagram!</p>
+            <div class="instagram-grid">
+                <!-- Instagram posts will be loaded here -->
+                <div class="instagram-post">
+                    <img src="Gemi2.4/images/ananas-ch-416x374.jpg" alt="Instagram Post">
+                    <div class="instagram-overlay">
+                        <i class="fab fa-instagram"></i>
+                    </div>
+                </div>
+                <div class="instagram-post">
+                    <img src="Gemi2.4/images/b3-416x374.jpg" alt="Instagram Post">
+                    <div class="instagram-overlay">
+                        <i class="fab fa-instagram"></i>
+                    </div>
+                </div>
+                <div class="instagram-post">
+                    <img src="Gemi2.4/images/migdale.jpg" alt="Instagram Post">
+                    <div class="instagram-overlay">
+                        <i class="fab fa-instagram"></i>
+                    </div>
+                </div>
+                <div class="instagram-post">
+                    <img src="Gemi2.4/images/papaya.jpg" alt="Instagram Post">
+                    <div class="instagram-overlay">
+                        <i class="fab fa-instagram"></i>
+                    </div>
+                </div>
+            </div>
+            <a href="https://www.instagram.com/ohvaz_ro/" target="_blank" class="instagram-link">
+                View More on Instagram
+            </a>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section id="faq" class="faq">
+        <div class="container">
+            <h2>Frequently Asked Questions</h2>
+            <div class="faq-container">
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFaq(this)">
+                        <h3>Are your oatmeal products gluten-free?</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Yes! Most of our oatmeal products are naturally gluten-free. We use certified gluten-free oats and process them in a dedicated gluten-free facility to ensure safety for those with celiac disease or gluten sensitivity.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFaq(this)">
+                        <h3>How should I store my oatmeal products?</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Store your oatmeal in a cool, dry place away from direct sunlight. Once opened, transfer to an airtight container and consume within 6 months for best quality and freshness.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFaq(this)">
+                        <h3>Do you offer international shipping?</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Currently, we ship within Romania and to most European Union countries. International shipping rates and delivery times vary by location. Contact us for specific shipping information to your country.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFaq(this)">
+                        <h3>What's the nutritional content of your oatmeal?</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Our oatmeal is rich in fiber, protein, and essential vitamins. Each serving typically contains 150-200 calories, 4-6g protein, 3-5g fiber, and various minerals like iron and magnesium. Specific nutritional information is available on each product page.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFaq(this)">
+                        <h3>Can I return products if I'm not satisfied?</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>We offer a 30-day satisfaction guarantee. If you're not completely happy with your purchase, contact us within 30 days for a full refund or exchange. Products must be in original packaging and unopened for hygiene reasons.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section class="newsletter">
+        <div class="container">
+            <div class="newsletter-content">
+                <h2>Stay Updated with OhVaz</h2>
+                <p>Get exclusive offers, new product alerts, and healthy breakfast tips delivered to your inbox!</p>
+                <form class="newsletter-form" onsubmit="subscribeNewsletter(event)">
+                    <input type="email" placeholder="Enter your email address" required>
+                    <button type="submit">Subscribe</button>
+                </form>
+                <p class="newsletter-privacy">We respect your privacy. Unsubscribe at any time.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Map Section -->
+    <section id="contact" class="map-section">
+        <div class="container">
+            <h2>Visit Our Store</h2>
+            <div class="contact-info">
+                <div class="contact-details">
+                    <h3>OhVaz Premium Oatmeal</h3>
+                    <p><i class="fas fa-map-marker-alt"></i> Soseaua Giurgiului 230, Sector 4, București, Romania</p>
+                    <p><i class="fas fa-phone"></i> +40 721 234 567</p>
+                    <p><i class="fas fa-envelope"></i> hello@ohvaz.ro</p>
+                    <div class="store-hours">
+                        <h4>Store Hours:</h4>
+                        <p>Monday - Friday: 9:00 AM - 7:00 PM</p>
+                        <p>Saturday: 10:00 AM - 6:00 PM</p>
+                        <p>Sunday: 11:00 AM - 4:00 PM</p>
+                    </div>
+                </div>
+                <div class="map-container">
+                    <iframe 
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2851.7829842494494!2d26.076549315445087!3d44.37369197910242!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x40b201c3b5b5b5b5%3A0x1234567890abcdef!2sSoseaua%20Giurgiului%20230%2C%20Bucure%C8%99ti%2C%20Romania!5e0!3m2!1sen!2sus!4v1234567890123!5m2!1sen!2sus"
+                        width="100%" 
+                        height="400" 
+                        style="border:0;" 
+                        allowfullscreen="" 
+                        loading="lazy" 
+                        referrerpolicy="no-referrer-when-downgrade">
+                    </iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>OhVaz</h3>
+                    <p>Premium oatmeal products for a healthier lifestyle. Made with love in Romania.</p>
+                    <div class="social-links">
+                        <a href="https://www.instagram.com/ohvaz_ro/" target="_blank"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#products">Products</a></li>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#faq">FAQ</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Customer Service</h4>
+                    <ul>
+                        <li><a href="#">Shipping Info</a></li>
+                        <li><a href="#">Returns</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact Info</h4>
+                    <p>Soseaua Giurgiului 230<br>Sector 4, București</p>
+                    <p>+40 721 234 567</p>
+                    <p>hello@ohvaz.ro</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 OhVaz. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Shopping Cart Modal -->
+    <div id="cartModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Shopping Cart</h2>
+                <span class="close" onclick="closeCartModal()">&times;</span>
+            </div>
+            <div class="modal-body">
+                <div id="cartItems"></div>
+                <div class="cart-total">
+                    <strong>Total: $<span id="cartTotal">0.00</span></strong>
+                </div>
+            </div>
+            <div class="modal-footer">
+                <button class="checkout-btn">Proceed to Checkout</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="oatmeal-store.js"></script>
+</body>
+</html>
